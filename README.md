@@ -63,4 +63,4 @@ ChatGPT를 활용하여 기존 표정인식 코드를 MediaPipe 기반 얼굴 �
 
 ## 8. 데모 영상
 
-유튜브 링크: https://youtu.be/gew5cafBr9s](https://youtu.be/K-oKip6Qd10
+유튜브 링크: https://youtu.be/K-oKip6Qd10
